@@ -34,8 +34,8 @@ st.set_page_config(
 # --------------------------------------------------
 # PROJECT CONFIGURATION
 # --------------------------------------------------
-PROCESSED_DIR = "data/processed"
-REPORT_DIR = "outputs/reports"
+PROCESSED_DIR = "venv/data/processed"
+REPORT_DIR = "venv/outputs/reports"
 
 FILES = {
     "cleaned": os.path.join(

@@ -1,0 +1,22 @@
+CARE TRANSITION ANALYTICS - EDA SUMMARY
+==================================================
+
+Total observations: 720
+Total columns: 6
+Start date: 2023-01-12 00:00:00
+End date: 2025-12-21 00:00:00
+Duplicate dates: 0
+Missing values: 0
+
+DESCRIPTIVE STATISTICS
+       children_apprehended  cbp_custody  children_transferred      hhs_care  children_discharged
+count            720.000000   720.000000            720.000000    720.000000           720.000000
+mean              93.523611   171.494444            128.668056   6061.275000           173.406944
+std               72.646625   126.354965             97.322012   2833.070109           125.702841
+min                0.000000     7.000000              0.000000   1972.000000             0.000000
+25%               12.000000    36.000000             14.000000   2467.750000            19.750000
+50%               99.000000   193.000000            157.000000   6406.500000           181.000000
+75%              147.250000   263.250000            199.250000   8010.250000           267.000000
+max              333.000000   531.000000            440.000000  11516.000000           505.000000
+
+EDA analysis completed.

@@ -1,0 +1,44 @@
+
+CARE TRANSITION ANALYTICS
+ANOMALY DETECTION SUMMARY
+----------------------------------------
+
+Total observations: 720
+
+Normal observations: 698
+
+Detected anomalies: 22
+
+Anomaly percentage: 3.06%
+
+Algorithm: Isolation Forest
+
+Contamination setting: 0.03
+
+Features analyzed:
+children_apprehended
+cbp_custody
+children_transferred
+hhs_care
+children_discharged
+transfer_efficiency_ratio
+discharge_effectiveness_index
+pipeline_throughput_rate
+backlog_accumulation_rate
+outcome_stability_score
+
+----------------------------------------
+INTERPRETATION
+
+Anomaly observations represent records whose
+combined operational values and KPI patterns
+differ from the patterns learned by the model.
+
+An anomaly does not automatically indicate
+an operational failure, a delayed placement,
+or an incorrect record.
+
+Each flagged observation requires contextual
+review before drawing operational conclusions.
+
+----------------------------------------
